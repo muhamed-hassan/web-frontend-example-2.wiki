@@ -1,3 +1,8 @@
+# [What is SPA?](https://en.wikipedia.org/wiki/Single-page_application)
+
+***
+***
+
 ![](https://github.com/muhamed-hassan/web-frontend-example-2/blob/master/docs/Home%20content.png)
 
 ***
