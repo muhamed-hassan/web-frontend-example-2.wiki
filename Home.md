@@ -1,4 +1,6 @@
-![the_dark_knight_assassin__by_pakin17_di69ddr-pre](https://github.com/user-attachments/assets/b8a61e77-8d40-4158-94dc-28ba72cd3293)
+![Marsh_Butte_and_Geikie_Peak,_Grand_Canyon](https://github.com/user-attachments/assets/7aac8205-f82d-4fb5-8e8d-8b040131e553)
+
+***
 
 # Prerequisites:
 
